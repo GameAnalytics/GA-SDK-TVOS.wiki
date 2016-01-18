@@ -34,7 +34,7 @@ receipt          | base64 string  | The transaction receipt. Nil allowed. | nil
 If the receipt is **nil** (or is an invalid receipt) then the GA servers will register that amount as **not validated**. 
 
 <br>
-In iOS objective-c you can get the receipt string like this (iOS7+).
+In iOS objective-c you can get the receipt string in base64 encoding like this.
 ```objective-c
  NSURL *receiptUrl = [[NSBundle mainBundle] appStoreReceiptURL];
  if (![[NSFileManager defaultManager] fileExistsAtPath:[receiptUrl path]]) {
@@ -42,12 +42,6 @@ In iOS objective-c you can get the receipt string like this (iOS7+).
      NSString *receipt = [receiptData base64EncodedStringWithOptions:0];
  }
 ```
-
-For iOS6 you need the transaction object to get the receipt.
-```objective-c
-    NSData *receiptData = [transaction transactionReceipt];
-    NSString *receipt = [receiptData base64Encoding];
-```  
 
 <br>
 Business event with auto fetch receipt
