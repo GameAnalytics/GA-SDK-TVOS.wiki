@@ -1,6 +1,13 @@
-![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-IOS
+![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-TVOS
 ==================================
-Documentation for the GameAnalytics SDK for **IOS native**.
+Documentation for the GameAnalytics SDK for **tvOS native**.
+
+<br>
+>:warning:  
+> The tvOS SDK is currently in BETA.  
+> The final version will be 1.0.0.  
+
+<br>
 
 For more information about the **GameAnalytics** service please read our [support](http://www.gameanalytics.com/docs/) pages.
 
