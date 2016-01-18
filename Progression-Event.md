@@ -31,7 +31,7 @@ score                | integer  | An optional score when a user **completes** or
 <br>
 > :warning:  
 > Note that counting progression attempts is not working in the tvOS SDK. 
-> This is due to how local storage is handled. Read more [here](tvOS Considerations).  
+> This is due to how local storage is handled. Read more [here](tvOS Limitations).  
 
 > :information_source:  
 > For more information on the progression event go [here](http://www.gameanalytics.com/docs/ga-data/).
