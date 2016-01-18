@@ -1,4 +1,4 @@
-Now we should be ready for adding code to activate the SDK! 
+Now we are ready for adding code to activate the SDK! Be aware of the following 3 phases..
 
 1. configuration
 2. initialization
