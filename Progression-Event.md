@@ -29,6 +29,10 @@ progression03        | string   | Not required. Use if needed. | Level01
 score                | integer  | An optional score when a user **completes** or **fails** a progression attempt. | 1023
 
 <br>
+> :warning:  
+> Note that counting progression attempts is not working in the tvOS SDK. 
+> This is due to how local storage is handled. Read more [here](tvOS Considerations).  
+
 > :information_source:  
 > For more information on the progression event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
