@@ -1,10 +1,10 @@
 Business events are used to track in-game transactions using real money.
 <br>
 > :information_source:  
-> Many games are hacked and distributed illegally.  
+> Mobile games are often hacked and distributed illegally.  
 > Hacking an app will often involve faking/simulating all purchase requests. This will result in several Business events being sent to GameAnalytics for transactions that never occurred.
 >  
-> GameAnalytics provide the option of **receipt validation** for each purchase sent to GA servers. This process can ensure that revenue metrics reflect the actual spending in your game.  
+> GameAnalytics provide the option of **receipt validation** for each purchase sent to GA servers. This process can ensure that revenue numbers reflect the actual spending in your game.  
 
 <br>
 >:warning: <br>
@@ -50,12 +50,9 @@ For iOS6 you need the transaction object to get the receipt.
 ```  
 
 <br>
-Business event with auto fetch receipt (iOS7+)
+Business event with auto fetch receipt
 -------------------------
-Using an alternative method it is possible to let the SDK **retrieve the receipt automatically** when called directly after a successful in-app purchase. The code performed by the SDK is identical (almost) to the objective-c example above for iOS7+.
-
-> :warning:  
-> Using this method on **iOS6.x** devices will cause the business event to be ignored. When supporting iOS6 you should retrieve and specify receipt manually.
+Using an alternative method it is possible to let the SDK **retrieve the receipt automatically** when called directly after a successful in-app purchase. The code performed by the SDK is identical (almost) to the objective-c example above.
 
 ``` objective-c
  [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" autoFetchReceipt: YES];
