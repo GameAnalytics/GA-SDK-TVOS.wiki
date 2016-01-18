@@ -4,9 +4,7 @@ To use the SDK in Xcode it is needed to add both the SDK library and it's depend
 - SystemConfiguration.framework
 - libsqlite3.tbd
 - libz.tbd
-- libGameAnalytics.a
-
-![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png?nocaching=2)
+- libGameAnalyticsTVOS.a
 
 Using Swift?
 ------------
