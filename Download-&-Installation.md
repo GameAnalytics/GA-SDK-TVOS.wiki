@@ -15,7 +15,7 @@ Select to 'copy the files' into your project.
 - **GameAnalytics.h**  
   Required header file containing methods for GameAnalytics.
 
-- **libGameAnalytics.a**  
+- **libGameAnalyticsTVOS.a**  
   Required static library for GameAnalytics.
 
 #### Framework
