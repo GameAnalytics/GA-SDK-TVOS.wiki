@@ -2,6 +2,7 @@
 SETUP
 ----------------------------------
 - [Download & Installation](Download & Installation)
+- [tvOS Limitations](tvOS Limitations)
 - [Configure Xcode](Configure Xcode)
 
 INITIALIZE SDK
