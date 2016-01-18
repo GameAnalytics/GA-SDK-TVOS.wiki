@@ -2,13 +2,10 @@ Manual installation
 ------------
 To manually download the SDK files use this button (or use the **Download ZIP** button from the repository).
 
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-IOS/archive/master.zip)
+[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-TVOS/archive/master.zip)
 
 These files contain both a **static library** and a **framework**.  
 Use one of these depending on the  project.
-
->:warning:  
-> All libraries are compiled with **bitcode support** and require Xcode7+. If using Xcode6 then use the static library placed in the **Library non-bitcode** folder.
 
 #### Static files
 
@@ -22,19 +19,19 @@ Select to 'copy the files' into your project.
   Required static library for GameAnalytics.
 
 #### Framework
-The framework is called **GameAnalytics.framework**. Add this to your project.
+The framework is called **GameAnalyticsTVOS.framework**. Add this to your project.
 
 When using a Framework it is needed to use the following when importing GameAnalytics.
 
 ```json
-#import <GameAnalytics/GameAnalytics.h>
+#import <GameAnalyticsTVOS/GameAnalytics.h>
 ```
 
 <br>
 
 CocoaPods Installation
 ------------
-Find our registered pod [here](https://cocoapods.org/?q=GA-SDK-IOS).  
+Find our registered pod [here](https://cocoapods.org/?q=GA-SDK-TVOS).  
 If you have not used pods before, then it is recommended to go to [cocoapods.org](https://cocoapods.org/) and read more about it. 
 
 Our CocoaPod will install the Framework version of the SDK.  
@@ -44,7 +41,7 @@ Update your **Podfile** (in your project directory) with this information using 
 
 ```json
 target '[YOUR-GAME-PROJECT-NAME]' do
-  pod 'GA-SDK-IOS', '~> 2.0'
+  pod 'GA-SDK-TVOS', '~> 0.1.0'
 end
 ```
 
