@@ -24,7 +24,7 @@ As most AppleTV will be fixed at either being offline or online it should work f
 
 Progression event attempt counts 
 ------------
-It is **not possible to count unique progression attempts** on tvOS due to the limitations on local storage and the nature of [NSUserDefaults](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSUserDefaults_Class/). This will result in **Level Attempts** metrics being displayed wrong in our tool.
+It is **not possible to count unique progression attempts** on tvOS due to the limitations on local storage and the nature of [NSUserDefaults](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSUserDefaults_Class/). This will result in **Level Attempts** metrics being displayed inaccurately in our tool.
 
 <br>
 
