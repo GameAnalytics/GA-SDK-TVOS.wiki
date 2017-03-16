@@ -1,17 +1,17 @@
 Business events are used to track in-game transactions using real money.
-<br>
+
 > :information_source:  
 > Mobile games are often hacked and distributed illegally.  
 > Hacking an app will often involve faking/simulating all purchase requests. This will result in several Business events being sent to GameAnalytics for transactions that never occurred.
 >  
 > GameAnalytics provide the option of **receipt validation** for each purchase sent to GA servers. This process can ensure that revenue numbers reflect the actual spending in your game.  
 
-<br>
->:warning: <br>
+
+>:warning: 
 > Some configuration is needed before receipt validation will be active.  
 > Read information about validation and requirements for different platforms [here](http://www.gameanalytics.com/docs/purchase-validation). 
   
-<br>
+
 Business event with receipt
 -------------------------
 When an in-app purchase is completed call the following method.
@@ -19,21 +19,21 @@ When an in-app purchase is completed call the following method.
  [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" receipt:**receipt string**];
 ```
 
-<br>
+
 
 Field            | Type    | Description | Example
 :--------------- | :------ | :------------- | :----------
-currency         | string  | Currency code in ISO 4217 format.<br>  [http://openexchangerates.org/currencies.json](http://openexchangerates.org/currencies.json) | USD
+currency         | string  | Currency code in ISO 4217 format.  [http://openexchangerates.org/currencies.json](http://openexchangerates.org/currencies.json) | USD
 amount           | integer | Amount in **cents**. | 99 is 0.99$
 itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
-cartType         | string  | The game location of the purchase.<br>Max 10 unique values.| EndOfLevel
+cartType         | string  | The game location of the purchase.Max 10 unique values.| EndOfLevel
 receipt          | base64 string  | The transaction receipt. Nil allowed. | nil
 
-<br>
+
 If the receipt is **nil** (or is an invalid receipt) then the GA servers will register that amount as **not validated**. 
 
-<br>
+
 In iOS objective-c you can get the receipt string in base64 encoding like this.
 ```objective-c
  NSURL *receiptUrl = [[NSBundle mainBundle] appStoreReceiptURL];
@@ -43,7 +43,7 @@ In iOS objective-c you can get the receipt string in base64 encoding like this.
  }
 ```
 
-<br>
+
 Business event with auto fetch receipt
 -------------------------
 Using an alternative method it is possible to let the SDK **retrieve the receipt automatically** when called directly after a successful in-app purchase. The code performed by the SDK is identical (almost) to the objective-c example above.
@@ -52,7 +52,7 @@ Using an alternative method it is possible to let the SDK **retrieve the receipt
  [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" autoFetchReceipt: YES];
 ```  
 
-<br>
+
 Price (cents) and the currency ISO 4217 format
 -------------------------
 The amount is an integer with the price cent value. Basically this means multiplying the retrieved price with 100. Also the currency has to conform to the ISO 4217 format.  
@@ -73,9 +73,9 @@ The code below demonstrates how to get price (cents) and currency from an SKProd
 
 ```
 
-<br>
+
 > :information_source:  
 > For more information regarding business events go [here](http://www.gameanalytics.com/docs/ga-data/).
 
-<br><br>
-[**NEXT &nbsp;→**](Resource Event)
+  
+[**NEXT &nbsp;→**](Resource-Event)
