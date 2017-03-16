@@ -6,10 +6,10 @@ Call this method to initialize using the **game key** and **game secret** for yo
 ``` 
 
 >:bulb:  
-> Don't have any keys yet?<br>
+> Don't have any keys yet?
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
-<br>
+
 Below is common example of the code placed in the **AppDelegate** class.
 
 ``` objective-c  
@@ -42,5 +42,5 @@ Below is common example of the code placed in the **AppDelegate** class.
 }
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](About Events)
+
+[**NEXT &nbsp;→**](About-Events)
