@@ -26,6 +26,5 @@ Progression event attempt counts
 ------------
 It is **not possible to count unique progression attempts** on tvOS due to the limitations on local storage and the nature of [NSUserDefaults](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSUserDefaults_Class/). This will result in **Level Attempts** metrics being displayed inaccurately in our tool.
 
-<br>
 
-[**NEXT &nbsp;→**](Configure Xcode)
+[**NEXT &nbsp;→**](Configure-Xcode)
