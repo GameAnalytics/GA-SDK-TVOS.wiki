@@ -1,11 +1,11 @@
-The **configuration phase** happens **before initialization** is called. The available configuration options are listed here.
+The **configuration phase** happens **before initialisation** is called. The available configuration options are listed here.
 - build
 - user id
 - available (allowed) custom dimensions
 - available (allowed) resource currencies
 - available (allowed) resource item types
 
-<br>
+
 **Build**
 
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
@@ -29,13 +29,13 @@ Note that if you introduce this into a game that is already deployed (using the 
 <br>
 **Specifying allowed values**
 
-For certain types it is required to define a whitelist containing possible unique values during the configuration phase. When the SDK is being used (after initialization) **only the specified values** will be allowed. **20** values are allowed for each list.
+For certain types it is required to define a whitelist containing possible unique values during the configuration phase. When the SDK is being used (after initialisation) **only the specified values** will be allowed. **20** values are allowed for each list.
 
-<br>
-> :information_source: <br>
+
+> :information_source: 
 > Processing many unique dimension values can be taxing for our servers. A few games with a poor implementation can seriously increase our cost and affect stability. Games will be blocked if they submit too many unique dimension values. We have this configuration requirement to guide users into planning what dimension values can be used.
 
-<br>
+
 ``` objective-c
  [GameAnalytics configureAvailableResourceCurrencies:@[@"gems", @"gold"]];
  [GameAnalytics configureAvailableResourceItemTypes:@[@"boost", @"lives"]];
@@ -45,7 +45,7 @@ For certain types it is required to define a whitelist containing possible uniqu
  [GameAnalytics configureAvailableCustomDimensions02:@[@"whale", @"dolphin"]];
  [GameAnalytics configureAvailableCustomDimensions03:@[@"horde", @"alliance"]];
 ```
-<br>
+
 >:information_source:  
 > Each **resource currency** string should only contain [A-Za-z] characters.  
 
@@ -58,5 +58,5 @@ If you use an engine framework (like [Cocos2d](http://cocos2d.org/)) then it is 
  [GameAnalytics configureEngineVersion:@"cocos2d 2.2.6"];
 ```
 -->
-<br><br>
+  
 [**NEXT &nbsp;→**](Initializing)
