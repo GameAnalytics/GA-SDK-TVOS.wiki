@@ -14,12 +14,12 @@ On iOS a new session will start once the game is launched (or when the app is "g
  3. Run a background task to submit queued events.
 
 
-<br>
-> :warning: <br>
+ 
+> :warning:  
 > If you are deploying **testflight** builds then please note that user id's are handled a bit differently.
 > The **testflight** environment is lacking any useful identifiers (they are random each app launch).
 > The SDK will create a random user_id internally and use it for each app launch. If the game is removed and installed again, then a new user_id will be created though and it will register as a new user.
 > Once it is deployed to the app store (or run locally on an actual device) it will track users (returning etc.) correctly.
 
-<br><br>
-[**NEXT &nbsp;→**](Event Queue)
+ 
+[**NEXT &nbsp;→**](Event-Queue)
